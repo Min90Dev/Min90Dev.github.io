@@ -1,0 +1,2 @@
+# JANUARY: replace pub-XXXXXXXXXXXXXXXX with your AdMob publisher ID (see README.md).
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<!-- Paths here start with /seoulhop-web/ (the repository name). The script below rewrites them on a custom domain. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page not found · SeoulHop</title>
+  <link rel="icon" href="/seoulhop-web/favicon.ico" data-path="favicon.ico">
+  <link rel="stylesheet" href="/seoulhop-web/assets/style.css" data-path="assets/style.css">
+</head>
+<body>
+<div class="appbar">
+  <div class="wrap">
+    <a class="brand" href="/seoulhop-web/" data-path="">
+      <img src="/seoulhop-web/assets/apple-touch-icon.png" data-path="assets/apple-touch-icon.png" alt="" width="36" height="36">
+      <span>SeoulHop<small>Android transit app for Seoul</small></span>
+    </a>
+    <!--CTA:EN--><span class="play-btn"><small>Coming soon on</small> Google Play</span><!--/CTA-->
+  </div>
+</div>
+<main class="narrow">
+  <h1>This stop doesn't exist</h1>
+  <p>The page you asked for is not here. Head back to the <a href="/seoulhop-web/" data-path="">home page</a> or pick a guide:</p>
+  <ul>
+    <li><a href="/seoulhop-web/guides/incheon-airport-to-seoul.html" data-path="guides/incheon-airport-to-seoul.html">Incheon Airport to Seoul</a></li>
+    <li><a href="/seoulhop-web/guides/seoul-subway-lost-and-found.html" data-path="guides/seoul-subway-lost-and-found.html">Seoul subway lost and found</a></li>
+    <li><a href="/seoulhop-web/guides/seoul-transit-cards.html" data-path="guides/seoul-transit-cards.html">Seoul transit cards</a></li>
+    <li><a href="/seoulhop-web/privacy.html" data-path="privacy.html">Privacy Policy</a></li>
+  </ul>
+  <aside class="cta">
+  <div>
+    <h2>Get SeoulHop on Google Play</h2>
+    <p>An offline Seoul subway map in your pocket.</p>
+  </div>
+  <!--CTA:EN--><span class="play-btn"><small>Coming soon on</small> Google Play</span><!--/CTA-->
+</aside>
+</main>
+<script>
+  if (location.pathname.indexOf('/seoulhop-web/') !== 0) {
+    document.querySelectorAll('[data-path]').forEach(function (el) {
+      el.setAttribute(el.tagName === 'IMG' ? 'src' : 'href', '/' + el.getAttribute('data-path'));
+    });
+  }
+</script>
+</body>
+</html>

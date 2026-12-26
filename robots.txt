@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://GITHUB_USER.github.io/seoulhop-web/sitemap.xml
